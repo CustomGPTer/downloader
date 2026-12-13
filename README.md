@@ -12,11 +12,26 @@
 
 Downloader sends files, folders and installed apps between Android phones, tablets and TVs on your own network, with QR pairing, a browser page for computers and iPhones, approval for every file and install on arrival. No cloud, no account.
 
-- Touch, tablet and Android TV layouts
-- Same Wi-Fi, local hotspot or Wi-Fi Direct, with QR pairing
-- A browser page for computers and iPhones on the same network
-- Every file must be accepted by the receiver, with SHA-256 checks; split APKs can be installed on arrival
-- No external servers, no adverts, no tracking
+### Sending
+
+- **Files and folders:** Send any file, or a whole folder with its structure kept.
+- **Installed apps:** Send an app as an APK, or as an APKS file with its split parts.
+- **Install on arrival:** Received APK, APKS and XAPK files can be installed straight away.
+- **Resend history:** Recent sends are kept so you can send them again.
+
+### Connecting
+
+- **Same network:** Wi-Fi or Ethernet, with devices found automatically.
+- **No router needed:** A local-only hotspot or Wi-Fi Direct where the device supports it.
+- **QR pairing:** Scan to pair, including from a computer or iPhone.
+- **Browser page:** Computers and iPhones send and download through a local web page that loads nothing from outside.
+
+### Phone, tablet and TV
+
+- **Android TV layout:** Built for the remote, with a banner on the TV home screen.
+- **Tablet and touch layouts:** Made for each screen size.
+- **Background receiving:** Keep receiving with a notification while you do other things, or switch it off.
+- **Checked transfers:** SHA-256 checks, resumable browser transfers and clear cancel controls.
 
 ## Download the Downloader APK
 
