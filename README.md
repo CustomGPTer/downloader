@@ -32,6 +32,7 @@ Downloader sends files, folders and installed apps between Android phones, table
 - **Tablet and touch layouts:** Made for each screen size.
 - **Background receiving:** Keep receiving with a notification while you do other things, or switch it off.
 - **Checked transfers:** SHA-256 checks, resumable browser transfers and clear cancel controls.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. It follows your phone or TV, or pick one in Settings > Language.
 
 ## Download the Downloader APK
 
